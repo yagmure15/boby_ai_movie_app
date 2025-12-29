@@ -1,0 +1,16 @@
+{
+    "common": {
+        "error": "Hata oluştu",
+        "success": "Başarılı",
+        "appTitle": "Boby AI Movie App"
+    },
+    "errors": {
+        "textFields": {
+            "required": "Bu alan zorunludur",
+            "email": "Geçerli bir email giriniz",
+            "passwordMismatch": "Şifreler uyuşmuyor",
+            "minLength": "En az $minLength karakter olmalı",
+            "maxLength": "En fazla $maxLength karakter olmalı"
+        }
+    }
+}

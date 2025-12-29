@@ -1,0 +1,9 @@
+base_locale: tr
+fallback_strategy: base_locale
+input_directory: lib/translations
+input_file_pattern: .i18n.json
+output_directory: lib/translations
+output_file_name: strings.g.dart
+namespaces: false
+translate_var: t
+enum_name: AppLocale
